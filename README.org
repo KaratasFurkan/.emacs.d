@@ -2490,6 +2490,7 @@ of `project-switch-commands' when selecting a project."
   :custom-face
   ;; TODO: python-ts-mode default fontification looks bad with level 4, and also looks less-colorful with level 3.
   ;; I customized some faces to make python look better but it makes other modes (e.g. yaml, toml, json) look bad.
+  ;; TODO: these are not applied to new treesit faces I guess, I need to re-check
   (font-lock-property-use-face ((t (:inherit font-lock-type-face))))
   (font-lock-function-call-face ((t (:inherit font-lock-type-face))))
   (font-lock-variable-use-face ((t (:inherit default)))))
@@ -3054,7 +3055,7 @@ pytest tests/test.py::TestSomething::test_something"
   (org-level-8 ((t (:height 1.0  :weight normal))))
   (org-drawer ((t (:foreground ,fk/light-color1))))
   (org-table ((t (:inherit org-block :foreground ,(face-foreground 'default) :extend nil))))
-  (org-document-title ((t (:family "AvQest" :height 3.0))))
+  (org-document-title ((t (:family "Pirata One" :height 4.0 :weight light))))  ; :family "AvQest"
   (org-block-begin-line ((t (:foreground ,fk/light-color1 :background ,fk/background-color :extend t))))
   (org-document-info-keyword ((t (:foreground ,fk/background-color))))  ; Make #+TITLE: invisible
   (org-meta-line ((t (:foreground ,fk/light-color1))))  ; Less distractive
